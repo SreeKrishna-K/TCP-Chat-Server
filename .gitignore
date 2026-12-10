@@ -1,0 +1,20 @@
+# Build output
+*.exe
+*.obj
+*.o
+*.out
+
+# Debug symbols
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.dll
+
+# Editor and OS
+.vscode/
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
